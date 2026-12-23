@@ -1,11 +1,6 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 ## 🖖 Olá, meu nome é <strong>Jorge Brandão!</strong>
-<h3> Sou um apaixonado por programação e tecnologia!</h3>
-
-- 💻 Explorando novas tecnologias e desenvolvendo soluções de software.
-- 🎓 Formação em **ADS** pela <a href="https://www.cruzeirodosul.edu.br/">Cruzeiro do Sul</a>
-- 💼 Trabalhando como **Engenheiro de Software Senior** na <a href="https://leega.com.br/">Leega</a>
 
 ## 🚀 Minhas Skills
 
